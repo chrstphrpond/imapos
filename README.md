@@ -6,9 +6,9 @@ A restaurant point-of-sale concept expressed through a responsive marketing webs
 
 ## Overview
 
-Mise is a portfolio implementation for a fictional food-and-beverage software brand. It combines a Next.js marketing site, reusable page sections, interactive motion, supporting information pages, and a Resend-backed contact endpoint.
+Mise is a self-initiated build for a concept food-and-beverage software brand. It combines a Next.js marketing site, reusable page sections, interactive motion, supporting information pages, and a Resend-backed contact endpoint.
 
-**Scope:** the public code contains the marketing experience and contact API. It does not contain a working POS, operator dashboard, authentication system, or database-backed order management. Product claims and customer-brand examples on the website belong to the fictional concept.
+**Scope:** the public code contains the marketing experience and contact API. It does not contain a working POS, operator dashboard, authentication system, or database-backed order management. Product claims and customer-brand examples on the website belong to the concept brand.
 
 ## Highlights
 
@@ -36,7 +36,7 @@ Open [localhost:3000](http://localhost:3000). Images referenced in the hosted as
 
 ### Contact email setup
 
-The site can run without email credentials. Without `RESEND_API_KEY`, the contact endpoint logs the submitted payload locally and returns a development-mode response; **no email is sent**. Use fictional contact details when testing.
+The site can run without email credentials. Without `RESEND_API_KEY`, the contact endpoint logs the submitted payload locally and returns a development-mode response; **no email is sent**. Use test contact details when testing.
 
 For email-enabled development, configure `RESEND_API_KEY` in your own Doppler project, then run:
 
