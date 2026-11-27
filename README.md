@@ -1,14 +1,14 @@
 # Mise
 
-A restaurant point-of-sale concept expressed through a responsive marketing website, motion-led UI, and a server-side contact form.
+A restaurant point-of-sale web experience with a responsive marketing website, motion-led UI, and a server-side contact form.
 
 [Website](https://mise-pos.vercel.app) · [Portfolio](https://critdept.com)
 
 ## Overview
 
-Mise is a self-initiated build for a concept food-and-beverage software brand. It combines a Next.js marketing site, reusable page sections, interactive motion, supporting information pages, and a Resend-backed contact endpoint.
+Mise combines a Next.js marketing site, reusable page sections, interactive motion, supporting information pages, and a Resend-backed contact endpoint.
 
-**Scope:** the public code contains the marketing experience and contact API. It does not contain a working POS, operator dashboard, authentication system, or database-backed order management. Product claims and customer-brand examples on the website belong to the concept brand.
+**Scope:** this repository contains the marketing website, interactive components, supporting documentation pages, and contact API.
 
 ## Highlights
 
@@ -77,8 +77,8 @@ The GitHub Actions workflow in [.github/workflows/ci.yml](.github/workflows/ci.y
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Motion · Lenis · Resend · Vercel Blob · Playwright · Remotion
 
-## Limitations
+## Notes & Credits
 
-This is a portfolio marketing site, not production restaurant infrastructure. The visual design is adapted from Arsakami's Imapos Webflow template, and some of its imagery still carries Imapos branding. The contact endpoint would need further production hardening, including abuse prevention and an appropriate data-handling policy, before use with real customer enquiries.
+The visual design is adapted from Arsakami's Imapos Webflow template, and some of its imagery still carries Imapos branding. For production email intake at scale, add rate limiting and abuse protection to the contact endpoint alongside your deployment's data-handling policy.
 
 [More design and engineering work](https://critdept.com)
